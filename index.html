@@ -102,7 +102,7 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .collage .c1{left:0;top:0;width:64%;height:62%;rotate:-3deg}
 .collage .c2{right:0;top:18%;width:48%;height:46%;rotate:4deg}
 .collage .c3{left:18%;bottom:0;width:52%;height:42%;rotate:-1deg}
-.collage .hand{position:absolute;right:4%;bottom:6%;rotate:-6deg}
+.collage .hand{position:absolute;right:0;top:4%;rotate:-6deg;max-width:34%;text-align:right}
 .quote{margin-top:26px;padding:22px 24px;border-radius:20px;background:var(--card);box-shadow:0 0 0 1px var(--line);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
 .quote .av{width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:Fraunces;font-weight:600;font-size:20px}
 .quote b{display:block;color:var(--ink);font-weight:600}
@@ -143,7 +143,13 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .pz-card.feature .reg{background:rgb(255 255 255/.12);color:#fff}
 .pz-card.feature img{position:absolute;right:-12%;top:-10%;width:86%;filter:drop-shadow(0 30px 30px rgb(0 0 0/.5));animation:spin 80s linear infinite}
 .pz-card.feature .n{color:rgb(246 239 228/.5)}
-@media (max-width:1000px){.pizzas{grid-template-columns:repeat(3,1fr)}}
+.menu-card{grid-column:span 2;background:var(--red);color:#fff;transition:background-color .3s var(--ease),translate .35s var(--ease),box-shadow .35s var(--ease)}
+.menu-card:hover{background:var(--red-2)}
+.menu-card h3{color:#fff;font-size:clamp(26px,2.4vw,34px)}
+.menu-card .go{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-weight:600}
+.menu-card .go svg{width:18px;height:18px}
+@media (max-width:1000px){.pizzas{grid-template-columns:repeat(3,1fr)}.menu-card{grid-column:span 1}}
+@media (max-width:640px){.menu-card{grid-column:span 2}}
 @media (max-width:640px){.pizzas{grid-template-columns:1fr 1fr}.pz-card{min-height:170px}.pz-card h3{font-size:19px}.pz-card.feature{min-height:360px}}
 
 /* music room */
@@ -330,8 +336,8 @@ footer{padding:50px 0 34px}
       <article class="pz-card"><span class="dot"></span><span class="n">08</span><div><span class="reg">Calabria</span><h3 style="margin-top:10px">La Calabria</h3></div></article>
       <article class="pz-card"><span class="dot"></span><span class="n">09</span><div><span class="reg">Liguria</span><h3 style="margin-top:10px">La Liguria, terra di confine</h3></div></article>
       <article class="pz-card"><span class="dot"></span><span class="n">10</span><div><span class="reg">Friuli · Piemonte</span><h3 style="margin-top:10px">Il Friuli incontra il Piemonte</h3></div></article>
+      <a class="pz-card menu-card menu-link" href="#"><span class="hand" style="color:#F3A48F">e tante altre…</span><div><h3>Tutto il menù</h3><span class="go">Sfoglia le pizze <svg><use href="#i-arrow"/></svg></span></div></a>
     </div>
-    <div style="display:flex;justify-content:center;margin-top:36px" data-reveal><a class="btn btn-ink menu-link" href="#">Tutto il menù <svg><use href="#i-arrow"/></svg></a></div>
   </div>
 </section>
 
